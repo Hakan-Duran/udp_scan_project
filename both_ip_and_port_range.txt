@@ -1,0 +1,447 @@
+C:\Users\Hakan\Desktop\scapy> python .\udp-scan.py
+WARNING: Wireshark is installed, but cannot read manuf !
+Welcome to the UDP Tool
+1. UDP Host Discovery       
+2. UDP Port Scan
+Enter your choice (1 or 2): 2
+Enter destination IP address (format: xx.xx.xx.xx/xx): 192.168.56.103/29
+Enter destination port range (xx-xx): 12343-12347
+Performing UDP host discovery for IP: 192.168.56.96:12343
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.96:12344
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.96:12345
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.96:12346
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.96:12347
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.97:12343
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.97:12344
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.97:12345
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.97:12346
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.97:12347
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.98:12343
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.98:12344
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.98:12345
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.98:12346
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.98:12347
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.99:12343
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.99:12344
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.99:12345
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.99:12346
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.99:12347
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.100:12343
+WARNING: Mac address to reach destination not found. Using broadcast.
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0x0
+  len       = 56
+  id        = 17
+  flags     =
+  frag      = 0
+  ttl       = 255
+  proto     = icmp
+  chksum    = 0xc9fd
+  src       = 192.168.56.100
+  dst       = 192.168.56.1
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0x7152
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0x890c
+        src       = 192.168.56.1
+        dst       = 192.168.56.100
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 12343
+           len       = 22
+           chksum    = 0xbea1
+
+ICMP Port Unreachable message from 192.168.56.100:12343
+Performing UDP host discovery for IP: 192.168.56.100:12344
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.100:12345
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.100:12346
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.100:12347
+WARNING: Mac address to reach destination not found. Using broadcast.
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0x0
+  len       = 56
+  id        = 21
+  flags     =
+  frag      = 0
+  ttl       = 255
+  proto     = icmp
+  chksum    = 0xc9f9
+  src       = 192.168.56.100
+  dst       = 192.168.56.1
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0x7152
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0x890c
+        src       = 192.168.56.1
+        dst       = 192.168.56.100
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 12347
+           len       = 22
+           chksum    = 0xbe9d
+
+ICMP Port Unreachable message from 192.168.56.100:12347
+Performing UDP host discovery for IP: 192.168.56.101:12343
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.101:12344
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.101:12345
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.101:12346
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.101:12347
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.102:12343
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.102:12344
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.102:12345
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.102:12346
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.102:12347
+WARNING: Mac address to reach destination not found. Using broadcast.
+No response received. 
+Performing UDP host discovery for IP: 192.168.56.103:12343
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0xc0
+  len       = 70
+  id        = 29595
+  flags     =
+  frag      = 0
+  ttl       = 64
+  proto     = icmp
+  chksum    = 0x14a3
+  src       = 192.168.56.103
+  dst       = 192.168.56.1
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0xeedd
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0x8909
+        src       = 192.168.56.1
+        dst       = 192.168.56.103
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 12343
+           len       = 22
+           chksum    = 0xbe9e
+###[ Raw ]###
+              load      = 'haloichbin9999'
+
+ICMP Port Unreachable message from 192.168.56.103:12343
+Performing UDP host discovery for IP: 192.168.56.103:12344
+Response received:
+###[ IP ]### 
+  version   = 4
+  ihl       = 5
+  tos       = 0xc0
+  len       = 70
+  id        = 29598
+  flags     =
+  frag      = 0
+  ttl       = 64
+  proto     = icmp
+  chksum    = 0x14a0
+  src       = 192.168.56.103
+  dst       = 192.168.56.1
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0xeedd
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0x8909
+        src       = 192.168.56.1
+        dst       = 192.168.56.103
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 12344
+           len       = 22
+           chksum    = 0xbe9d
+###[ Raw ]###
+              load      = 'haloichbin9999'
+
+ICMP Port Unreachable message from 192.168.56.103:12344
+Performing UDP host discovery for IP: 192.168.56.103:12345
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0x0
+  len       = 42
+  id        = 30912
+  flags     = DF
+  frag      = 0
+  ttl       = 64
+  proto     = udp
+  chksum    = 0xd049
+  src       = 192.168.56.103
+  dst       = 192.168.56.1
+  \options   \
+###[ UDP ]###
+     sport     = 12345
+     dport     = 40123
+     len       = 22
+     chksum    = 0xbe9c
+###[ Raw ]###
+        load      = 'haloichbin9999'
+###[ Padding ]###
+           load      = '\x00\x00\x00\x00'
+
+Open port: 192.168.56.103:12345
+Performing UDP host discovery for IP: 192.168.56.103:12346
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0xc0
+  len       = 70
+  id        = 29602
+  flags     =
+  frag      = 0
+  ttl       = 64
+  proto     = icmp
+  chksum    = 0x149c
+  src       = 192.168.56.103
+  dst       = 192.168.56.1
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0xeedd
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0x8909
+        src       = 192.168.56.1
+        dst       = 192.168.56.103
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 12346
+           len       = 22
+           chksum    = 0xbe9b
+###[ Raw ]###
+              load      = 'haloichbin9999'
+
+ICMP Port Unreachable message from 192.168.56.103:12346
+Performing UDP host discovery for IP: 192.168.56.103:12347
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0xc0
+  len       = 70
+  id        = 29604
+  flags     =
+  frag      = 0
+  ttl       = 64
+  proto     = icmp
+  chksum    = 0x149a
+  src       = 192.168.56.103
+  dst       = 192.168.56.1
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0xeedd
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0x8909
+        src       = 192.168.56.1
+        dst       = 192.168.56.103
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 12347
+           len       = 22
+           chksum    = 0xbe9a
+###[ Raw ]###
+              load      = 'haloichbin9999'
+
+ICMP Port Unreachable message from 192.168.56.103:12347
+{'192.168.56.96': {}, '192.168.56.97': {}, '192.168.56.98': {}, '192.168.56.99': {}, '192.168.56.100': {'12343': 'closed', '12347': 'closed'}, '192.168.56.101': {}, 
+'192.168.56.102': {}, '192.168.56.103': {'12343': 'closed', '12344': 'closed', '12345': 'open', '12346': 'closed', '12347': 'closed'}}
+###############
+
+IP Address: 192.168.56.96
+###############
+
+IP Address: 192.168.56.97
+###############
+
+IP Address: 192.168.56.98
+###############
+
+IP Address: 192.168.56.99
+###############
+
+IP Address: 192.168.56.100
+Port 12343:     closed
+Port 12347:     closed
+###############
+
+IP Address: 192.168.56.101
+###############
+
+IP Address: 192.168.56.102
+###############
+
+IP Address: 192.168.56.103
+Port 12343:     closed
+Port 12344:     closed
+Port 12345:     open
+Port 12346:     closed
+Port 12347:     closed

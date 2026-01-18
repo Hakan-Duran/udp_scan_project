@@ -1,0 +1,538 @@
+!!!!!!!!!!! 192.168.1.104 - port 1-10 icmp port unreachable !!!!!!!!!!!!!!
+
+PS C:\Users\Hakan\Desktop\scapy> python .\udp-scan.py
+WARNING: Wireshark is installed, but cannot read manuf !
+Welcome to the UDP Tool
+1. UDP Host Discovery       
+2. UDP Port Scan
+Enter your choice (1 or 2): 2
+Enter destination IP address (format: xx.xx.xx.xx/xx): 192.168.1.104/32
+Enter destination port range (xx-xx): 1-10  
+Performing UDP host discovery for IP: 192.168.1.104:1
+Response received:
+###[ IP ]### 
+  version   = 4
+  ihl       = 5
+  tos       = 0x0
+  len       = 56
+  id        = 1
+  flags     = DF
+  frag      = 0
+  ttl       = 128
+  proto     = icmp
+  chksum    = 0x76ea
+  src       = 192.168.1.104
+  dst       = 192.168.1.33
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0x376
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0xf6e8
+        src       = 192.168.1.33
+        dst       = 192.168.1.104
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 1
+           len       = 22
+           chksum    = 0x5cb4
+
+ICMP Port Unreachable message from 192.168.1.104:1
+Performing UDP host discovery for IP: 192.168.1.104:2
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0x0
+  len       = 56
+  id        = 2
+  flags     = DF
+  frag      = 0
+  ttl       = 128
+  proto     = icmp
+  chksum    = 0x76e9
+  src       = 192.168.1.104
+  dst       = 192.168.1.33
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0x376
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0xf6e8
+        src       = 192.168.1.33
+        dst       = 192.168.1.104
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 2
+           len       = 22
+           chksum    = 0x5cb3
+
+ICMP Port Unreachable message from 192.168.1.104:2
+Performing UDP host discovery for IP: 192.168.1.104:3
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0x0
+  len       = 56
+  id        = 3
+  flags     = DF
+  frag      = 0
+  ttl       = 128
+  proto     = icmp
+  chksum    = 0x76e8
+  src       = 192.168.1.104
+  dst       = 192.168.1.33
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0x376
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0xf6e8
+        src       = 192.168.1.33
+        dst       = 192.168.1.104
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 3
+           len       = 22
+           chksum    = 0x5cb2
+
+ICMP Port Unreachable message from 192.168.1.104:3
+Performing UDP host discovery for IP: 192.168.1.104:4
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0x0
+  len       = 56
+  id        = 4
+  flags     = DF
+  frag      = 0
+  ttl       = 128
+  proto     = icmp
+  chksum    = 0x76e7
+  src       = 192.168.1.104
+  dst       = 192.168.1.33
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0x376
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0xf6e8
+        src       = 192.168.1.33
+        dst       = 192.168.1.104
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 4
+           len       = 22
+           chksum    = 0x5cb1
+
+ICMP Port Unreachable message from 192.168.1.104:4
+Performing UDP host discovery for IP: 192.168.1.104:5
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0x0
+  len       = 56
+  id        = 5
+  flags     = DF
+  frag      = 0
+  ttl       = 128
+  proto     = icmp
+  chksum    = 0x76e6
+  src       = 192.168.1.104
+  dst       = 192.168.1.33
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0x376
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0xf6e8
+        src       = 192.168.1.33
+        dst       = 192.168.1.104
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 5
+           len       = 22
+           chksum    = 0x5cb0
+
+ICMP Port Unreachable message from 192.168.1.104:5
+Performing UDP host discovery for IP: 192.168.1.104:6
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0x0
+  len       = 56
+  id        = 6
+  flags     = DF
+  frag      = 0
+  ttl       = 128
+  proto     = icmp
+  chksum    = 0x76e5
+  src       = 192.168.1.104
+  dst       = 192.168.1.33
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0x376
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0xf6e8
+        src       = 192.168.1.33
+        dst       = 192.168.1.104
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 6
+           len       = 22
+           chksum    = 0x5caf
+
+ICMP Port Unreachable message from 192.168.1.104:6
+Performing UDP host discovery for IP: 192.168.1.104:7
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0x0
+  len       = 56
+  id        = 7
+  flags     = DF
+  frag      = 0
+  ttl       = 128
+  proto     = icmp
+  chksum    = 0x76e4
+  src       = 192.168.1.104
+  dst       = 192.168.1.33
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0x376
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0xf6e8
+        src       = 192.168.1.33
+        dst       = 192.168.1.104
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = echo
+           len       = 22
+           chksum    = 0x5cae
+
+ICMP Port Unreachable message from 192.168.1.104:7
+Performing UDP host discovery for IP: 192.168.1.104:8
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0x0
+  len       = 56
+  id        = 8
+  flags     = DF
+  frag      = 0
+  ttl       = 128
+  proto     = icmp
+  chksum    = 0x76e3
+  src       = 192.168.1.104
+  dst       = 192.168.1.33
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0x376
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0xf6e8
+        src       = 192.168.1.33
+        dst       = 192.168.1.104
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 8
+           len       = 22
+           chksum    = 0x5cad
+
+ICMP Port Unreachable message from 192.168.1.104:8
+Performing UDP host discovery for IP: 192.168.1.104:9
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0x0
+  len       = 56
+  id        = 9
+  flags     = DF
+  frag      = 0
+  ttl       = 128
+  proto     = icmp
+  chksum    = 0x76e2
+  src       = 192.168.1.104
+  dst       = 192.168.1.33
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0x376
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0xf6e8
+        src       = 192.168.1.33
+        dst       = 192.168.1.104
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = discard
+           len       = 22
+           chksum    = 0x5cac
+
+ICMP Port Unreachable message from 192.168.1.104:9
+Performing UDP host discovery for IP: 192.168.1.104:10
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0x0
+  len       = 56
+  id        = 10
+  flags     = DF
+  frag      = 0
+  ttl       = 128
+  proto     = icmp
+  chksum    = 0x76e1
+  src       = 192.168.1.104
+  dst       = 192.168.1.33
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0x376
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0xf6e8
+        src       = 192.168.1.33
+        dst       = 192.168.1.104
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 10
+           len       = 22
+           chksum    = 0x5cab
+
+ICMP Port Unreachable message from 192.168.1.104:10
+{'192.168.1.104': {'1': 'closed', '2': 'closed', '3': 'closed', '4': 'closed', '5': 'closed', '6': 'closed', '7': 'closed', '8': 'closed', '9': 'closed', 
+'10': 'closed'}}
+###############
+
+IP Address: 192.168.1.104
+Port 1: closed
+Port 2: closed
+Port 3: closed
+Port 4: closed
+Port 5: closed
+Port 6: closed
+Port 7: closed
+Port 8: closed
+Port 9: closed
+Port 10:        closed
+
+!!!!!!!!!!! 192.168.1.104 - port 1-10 icmp port unreachable !!!!!!!!!!!!!!
+
+!!!!!!!!!!! PLC - port 7 OPENED !!!!!!!!!!!!!!!!!
+
+PS C:\Users\Hakan\Desktop\scapy> python .\udp-scan.py
+WARNING: Wireshark is installed, but cannot read manuf !
+Welcome to the UDP Tool
+1. UDP Host Discovery  
+2. UDP Port Scan       
+Enter your choice (1 or 2): 2
+Enter destination IP address (format: xx.xx.xx.xx/xx): 192.168.1.5/32
+Enter destination port range (xx-xx): 1-10
+Performing UDP host discovery for IP: 192.168.1.5:1
+No response received. 
+Performing UDP host discovery for IP: 192.168.1.5:2
+No response received. 
+Performing UDP host discovery for IP: 192.168.1.5:3
+No response received. 
+Performing UDP host discovery for IP: 192.168.1.5:4
+No response received. 
+Performing UDP host discovery for IP: 192.168.1.5:5
+No response received. 
+Performing UDP host discovery for IP: 192.168.1.5:6
+No response received. 
+Performing UDP host discovery for IP: 192.168.1.5:7
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0x0
+  len       = 42
+  id        = 59818
+  flags     =
+  frag      = 0
+  ttl       = 255
+  proto     = udp
+  chksum    = 0x4ea1
+  src       = 192.168.1.5
+  dst       = 192.168.1.33
+  \options   \
+###[ UDP ]###
+     sport     = echo
+     dport     = 40123
+     len       = 22
+     chksum    = 0x5d11
+###[ Raw ]###
+        load      = 'haloichbin9999'
+###[ Padding ]###
+           load      = '\x00\x00\x00\x00'
+
+Open port: 192.168.1.5:7
+Performing UDP host discovery for IP: 192.168.1.5:8
+No response received. 
+Performing UDP host discovery for IP: 192.168.1.5:9
+No response received. 
+Performing UDP host discovery for IP: 192.168.1.5:10
+No response received. 
+{'192.168.1.5': {'7': 'open'}}
+###############
+
+IP Address: 192.168.1.5
+Port 7: open

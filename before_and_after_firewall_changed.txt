@@ -1,0 +1,57 @@
+sudo ufw deny 1234/udp
+
+stealth mode activated, there is no response.
+
+
+
+sudo ufw allow 1235/udp (there is no service which publishes at that port)
+
+Now it says that it is "closed", because there is response but it is "ICMP port unreachable".
+
+
+
+Performing UDP host discovery for IP: 192.168.56.104
+Response received:
+###[ IP ]###
+  version   = 4
+  ihl       = 5
+  tos       = 0xc0
+  len       = 70
+  id        = 62572
+  flags     =
+  frag      = 0
+  ttl       = 64
+  proto     = icmp
+  chksum    = 0x93d0
+  src       = 192.168.56.104
+  dst       = 192.168.56.1
+  \options   \
+###[ ICMP ]###
+     type      = dest-unreach
+     code      = port-unreachable
+     chksum    = 0xeede
+     reserved  = 0
+     length    = 0
+     nexthopmtu= 0
+     unused    = ''
+###[ IP in ICMP ]###
+        version   = 4
+        ihl       = 5
+        tos       = 0x0
+        len       = 42
+        id        = 1
+        flags     =
+        frag      = 0
+        ttl       = 64
+        proto     = udp
+        chksum    = 0x8908
+        src       = 192.168.56.1
+        dst       = 192.168.56.104
+        \options   \
+###[ UDP in ICMP ]###
+           sport     = 40123
+           dport     = 1235
+           len       = 22
+           chksum    = 0xea01
+###[ Raw ]###
+              load      = 'haloichbin9999'
